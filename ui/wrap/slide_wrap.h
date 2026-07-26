@@ -58,6 +58,8 @@ public:
 
 	QMargins getMargins() const override;
 
+	anim::transition ease = anim::linear;
+
 protected:
 	int resizeGetHeight(int newWidth) override;
 	void wrappedSizeUpdated(QSize size) override;
@@ -157,4 +159,3 @@ private:
 };
 
 } // namespace Ui
-
